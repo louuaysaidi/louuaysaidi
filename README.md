@@ -7,8 +7,7 @@
 <p align="center">
   <a href="mailto:louuaysaidi@gmail.com"><img src="https://img.shields.io/badge/Email-louuaysaidi%40gmail.com-1f3a5f?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.linkedin.com/in/in/louuaysaidi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://komarev.com/ghpvc/?username=YOUR-GITHUB-USERNAME&label=Profile%20views&color=1f3a5f&style=flat" alt="Profile views">
-</p>
+
 
 ---
 
