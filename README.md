@@ -2,12 +2,11 @@
 
 <p align="center">
   Software Engineering & Information Systems student at <b>ITEAM University</b> · Tunis, Tunisia 🇹🇳<br>
-  Web developer · Seeking an end-of-studies internship
 </p>
 
 <p align="center">
   <a href="mailto:louuaysaidi@gmail.com"><img src="https://img.shields.io/badge/Email-louuaysaidi%40gmail.com-1f3a5f?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/in/louuaysaidi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <img src="https://komarev.com/ghpvc/?username=YOUR-GITHUB-USERNAME&label=Profile%20views&color=1f3a5f&style=flat" alt="Profile views">
 </p>
 
@@ -19,7 +18,6 @@
 - 🌐 Building web applications with **React, Angular, NestJS and Spring Boot**
 - 🤝 Vice President (Project Management) at **Future Technology Club (FTC)**
 - 🛒 Customer-oriented mindset gained through e-commerce and community management
-- 🗣️ Arabic (native) · French (B2) · English (B2)
 
 ## 🛠️ Tech stack
 
@@ -62,7 +60,3 @@
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&hide_border=true&theme=default&title_color=1f3a5f&icon_color=1f3a5f" alt="GitHub stats">
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&hide_border=true&title_color=1f3a5f" alt="Top languages">
 </p>
-
-## 📫 Let's connect
-
-I'm looking for an end-of-studies internship in web development. Feel free to reach out by [email](mailto:louuaysaidi@gmail.com) or on LinkedIn.
